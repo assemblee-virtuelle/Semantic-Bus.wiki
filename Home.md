@@ -8,6 +8,7 @@ The semantic bus is an hybrid between an Enterprise Bus (ESB) and an Extract Tra
 
 The aim is to provide organizations an ergonomic, modular, and powerful open-source tool capable of ensuring interoperability between several heterogeneous systems, technically as semantically.
 
+[une présentation](https://docs.google.com/presentation/d/1H098RcifHLJ9LNyElSDSG2erPWZdngtDqkDyYwZWpWU/pub?start=false&loop=false&delayms=3000) 
 
 # Install and launch
 
