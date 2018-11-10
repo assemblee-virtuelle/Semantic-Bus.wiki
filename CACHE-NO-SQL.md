@@ -1,4 +1,4 @@
-Mettre en cache les données et les réintéroger.
+Sauvegarder un flux et le réutiliser sans avoir besoin de requêter la source.
 
 Description :
 <p>Ce composant permet de stocker les données traitées dans une base de données (cache). 
