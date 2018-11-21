@@ -1,0 +1,1 @@
+Ce composant va déclencher à intervalles de temps réguliers le traitement des données afin de maintenir des données à jour dans le cache (composant suivant). L’intervalle de temps est paramétrable.
