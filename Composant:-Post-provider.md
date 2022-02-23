@@ -1,0 +1,1 @@
+Ce composant permet de créer des API HTTP qui supporte tous les verbes HTTP contrairement à ce qui est indiqué dans le titre et la description.
