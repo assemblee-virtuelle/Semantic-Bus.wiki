@@ -1,7 +1,6 @@
 *Un composant permettant d'executer du code JavaScript.*
 
 Il s'utilise en entrant du code où {$.champs} va représenter le champs auquel on veut faire des modifications.
-Il faut veiller à utiliser le signe égal '=' au début de chaque morceau de code !
 
 ⚠️ N'oubliez pas d'utiliser un composant Deeper Focus si nécessaire avant son utilisation.
 
@@ -14,17 +13,17 @@ Exemple de donnée à traiter :
 
 Si l'on souhaite accéder uniquement au champs "key" on va mettre ce code dans le composant JsEvaluation : 
 ```javascript
-={$.key}
+{$.key}
 ```
 
 Si l'on souhaite accéder au champs "bf_latitude" dans "geolocation" on va utiliser cette notation : 
 ```javascript
-={$.geolocation.bf_latitude}
+{$.geolocation.bf_latitude}
 ```
 
 Et si l'on souhaite transformer toutes les valeurs du champs "key" en minuscule on peut faire : 
 ```javascript
-={$.key}.toLowerCase();
+{$.key}.toLowerCase();
 ```
 
 Ce qui nous renverra par exemple : 
