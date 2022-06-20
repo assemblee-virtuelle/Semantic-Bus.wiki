@@ -1,6 +1,6 @@
 _à compléter_
 
-Scrappe une page HTML.
+Scrappe une page HTML. (Récupération de données automatisée d'une page HTML)
 
 ### Fonctionnement technique 
 
@@ -16,10 +16,11 @@ Scrappe une page HTML.
 
 ### Paramètres 
 
-- ****:
-- ****:
-- ****:
-- ****:
-- ****:
+- **User**:
+- **Key**:
+- **Name of Sauce Labs Job**:
+- **URL**: URL du site qui sera scrappé.
+- **Timeout for each action (second)**: Temps à laisser entre chaque action, en secondes.
+- **Ajouter un scénario**: 
 
 
