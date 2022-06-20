@@ -23,7 +23,7 @@ Et si l'on souhaite transformer toutes les valeurs du champs "key" en minuscule 
 {$.key}.toLowerCase();
 ```
 
-Ce qui nous renverra par exemple : 
+Si on applique `{$.key}.toLowerCase();` sur notre donnée, on obtiendra par exemple : 
 ```javascript
 0 : cartographie des acteurs de la bifurcation - guingamp climat
 ```
