@@ -1,5 +1,5 @@
 Un composant permettant d'executer du code JavaScript.
-Il s'utilise en entrant du code où {$.champs} va représenter le champs auquel on veut faire des modifications.
+Il s'utilise en entrant du code où `{$.champs}` va représenter le champs auquel on veut faire des modifications.
 
 ### Exemples
 
