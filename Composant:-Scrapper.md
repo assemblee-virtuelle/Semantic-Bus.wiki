@@ -1,6 +1,25 @@
-Scrapper une page HTML.
-<p>·         Extraire des données contenu dans une page web.
-<p>·         utilisation de scénario WebDriverIO
-<p>·         Couplage possible avec le composant Focus pour réaliser du Crawling
-<p>·         Attention aux CGU et au droit des contenus (Data Players décline toute responsabilité)
-<p>Tarifs en fonction du compte utilisé
+_à compléter_
+
+Scrappe une page HTML.
+
+### Fonctionnement technique 
+
+* Extrait des données contenues dans une page web en utilisant le scénario WebDriverIO.
+* Peut être couplé avec le composant Deeper Focus pour réaliser du Crawling de données.
+
+### Exemple
+
+### Mise en garde ⚠️ 
+
+* Attention aux CGU et aux droit des contenus scrappés, **Data Players décline toute responsabilité**.
+* Tarifs en fonction du compte utilisé
+
+### Paramètres 
+
+- ****:
+- ****:
+- ****:
+- ****:
+- ****:
+
+
