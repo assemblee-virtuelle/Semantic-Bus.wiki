@@ -1,3 +1,10 @@
-Interroger l'API adresse.data.gouv.fr pour trouver la latitude et la longitude avec une adresse.
-Description:<p>Ce composant permet d'interroger l’API de adresse.data.gouv.fr pour trouver une adresse + code postal + code Insee à partir de la latitude et la longitude.</p>
+Interroge l'API adresse.data.gouv.fr pour trouver une adresse à partir d'une latitude et d'une longitude contenue dans chaque donnée.
 
+### Mise en garde ⚠️ 
+
+* Cette API ne concerne que les données situées en France.
+
+### Paramètres 
+
+- **Code Postal, Code INSEE, Ville**: Nom des champs qui recevront le code postal, le code INSEE, le nom de ville trouvé grâce à la latitude et la longitude contenue dans les données.
+- **Latitude, Longitude**: Permet de sélectionner les champs correspondant à la latitude et à la longitude. 
