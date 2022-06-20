@@ -1,8 +1,10 @@
-Extrait une valeur selon son chemin.
+Extrait une donnée selon son chemin.
 
 ### Exemple
 
-Si l'on passe cet objet au composant, avec `data` comme valeur pour le champ "Chemin vers la valeur à récupérer et la mettre à la racine" :
+#### Extraction d'un objet
+
+Prenons cette donnée en exemple.
 
 ```
 {
@@ -12,8 +14,7 @@ Si l'on passe cet objet au composant, avec `data` comme valeur pour le champ "Ch
   }
 }
 ```
-
-On obtiendra ce résultat:
+Si l'on passe cette donnée au composant avec `data` comme valeur pour le champs "Chemin vers la valeur à récupérer et la mettre à la racine", on obtiendra ce résultat:
 
 ```
 {
@@ -21,9 +22,9 @@ On obtiendra ce résultat:
 }
 ```
 
-### Extraire un array
+#### Extraction d'un tableau
 
-Pour extraire le contenu de `data` pour une array de ce type:
+Prenons cette donnée en exemple.
 
 ```
 {
@@ -35,5 +36,8 @@ Pour extraire le contenu de `data` pour une array de ce type:
   }]
 }
 ```
+Pour extraire le contenu de `data` pour une array de ce type, il suffit d'utiliser `0.data` comme valeur du champs "Chemin vers la valeur à récupérer et la mettre à la racine".
 
-Utiliser `0.data` comme valeur du champ du composant.
+### Paramètres 
+
+- **Chemin vers la valeur à récupérer et la mettre à la racine**: Nom du champs à partir duquel va être extrait la donnée.
