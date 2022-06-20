@@ -1,10 +1,7 @@
-*Un composant permettant d'executer du code JavaScript.*
-
+Un composant permettant d'executer du code JavaScript.
 Il s'utilise en entrant du code où {$.champs} va représenter le champs auquel on veut faire des modifications.
 
-⚠️ N'oubliez pas d'utiliser un composant Deeper Focus si nécessaire avant son utilisation.
-
------
+### Exemples
 
 Exemple de donnée à traiter : 
 ```json
@@ -30,3 +27,11 @@ Ce qui nous renverra par exemple :
 ```javascript
 0 : cartographie des acteurs de la bifurcation - guingamp climat
 ```
+
+### Mise en garde ⚠️ 
+
+* N'oubliez pas d'utiliser un composant Deeper Focus si nécessaire avant son utilisation.
+
+### Paramètres
+
+- **Code Javascript à faire appliquer aux données**: Le code à entrer qui sera appliqué sur toutes les données.
