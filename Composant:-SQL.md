@@ -1,3 +1,5 @@
+_à compléter_
+
 Interroge une base de données SQL.
 
 ### Fonctionnement technique
@@ -13,7 +15,13 @@ Pour plus de renseignements sur les queries MongoDB : https://mongoosejs.com/doc
 ### Paramètres
 
 - **Serveur (sans la base de données)**: URL du serveur sur lequel est la base de données souhaitée.
-- **Base de données**: Nom de la base de donnée.
+- **Base de données ou Database**: Nom de la base de donnée.
 - **Nom de la collection**: 
 - **Ne pas supprimer avant injection**:
-- **Valeur**: Requête qui sera executée pour récupérer les données.
+- **Valeur ou Documentation requêtes**: Requête qui sera executée pour récupérer les données.
+- **Username**: Nom de l'utilisateur de la base de données.
+- **Nom de la table**:
+- **Driver**:
+- **Host**:
+- **Port**:
+- **Password**: Mot de passe de l'utilisateur.
