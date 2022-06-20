@@ -1,4 +1,10 @@
-Interroger l'API adresse.data.gouv.fr pour trouver une adresse avec la latitude et la longitude.
+Interroge l'API **adresse.data.gouv.fr** pour trouver une latitude et une longitude à partir d'une adresse contenue dans chaque donnée.
 
-Description:
-<p>Ce composant permet d'interroger l’API de adresse.data.gouv pour trouver la latitude et la longitude à partir de l’adresse de chaque enregistrement. Il se paramétre en précisant quelle propriété contient quel type d’information (rue, ville, pays…) et quelles propriétés vont être renseignées avec la latitude et la longitude.</p>
+### Mise en garde ⚠️ 
+
+* Cette API ne concerne que les données situées en France.
+
+### Paramètres 
+
+- **Rue, Ville, Code Postal, Pays**: Permet de sélectionner les champs correspondant au nom de la rue, à la ville, au code postal et au pays. C'est l'adresse contenue dans les données. Ce ne sont pas des paramètres qui sont tous obligatoires à remplir afin d'obtenir un résultat.
+- **Latitude, Longitude**: Nom des champs qui recevront la latitude et la longitude trouvée grâce à l'adresse composée du code postal, de la rue... contenue dans les données.
