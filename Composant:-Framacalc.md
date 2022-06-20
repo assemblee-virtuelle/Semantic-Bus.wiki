@@ -2,7 +2,7 @@ Interroge une feuille de calcul Framacalc/Ethercalc qui fournit un flux CSV.
 
 ### Mise en garde ⚠️ 
 
-* il faut utiliser https://framacalc.org/ et non pas lite.framacalc.org pour trouver le bon ID de Framacalc.
+* il faut utiliser https://framacalc.org/ et non pas https://lite.framacalc.org pour trouver le bon ID de Framacalc.
 
 ### Paramètres 
 
