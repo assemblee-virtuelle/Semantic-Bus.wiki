@@ -1,6 +1,6 @@
 _à renommer HTTP Consumer_
 
-Crée des API HTTP supportant tous les verbes HTTP (Get, Post, Patch, Put, Delete).
+Créé des API HTTP supportant tous les verbes HTTP (Get, Post, Patch, Put, Delete).
 
 ### Exemple 
 
