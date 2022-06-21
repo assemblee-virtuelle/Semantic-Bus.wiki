@@ -1,12 +1,14 @@
 Transforme un objet par mapping grâce à un objet transformation.
 
-### Exemple 
+### Exemples
+
+#### Changer le nom des champs
 
 Prenons cette donnée en exemple : 
 `{ id : "2", fields { city : "Dar es salaam", contact : "biobuutz@gmail.com" } }`
 
 Si l'on souhaite que les champs city et contact soient renommés en "addressLocality" et en "email", il suffit d'appuyer à droite dans le carré bleu, sur "append" deux fois et de rentrer ceci : 
-```json
+```js
 id : $.id
 email : $.fields.Contact
 addressLocality : $.fields.City
@@ -16,12 +18,14 @@ Vous noterez que pour accéder à un champs il suffit de faire `$.champs`.
 Et pour accéder à un objet au sein de notre donnée, il suffit de mettre son nom après un signe "$" et de mettre le nom du champs recherché par la suite : `$.objet.champs`.
 
 Ce qui donnera comme résultat : 
-`{ id : "2", email : "biobuutz@gmail.com", addressLocality : "Dar es salaam" }`
+`{ id : "2", email : "biobuutz@gmail.com", addressLocality : "Dar es Salaam" }`
+
+#### Réorganiser la donnée
 
 Si l'on souhaite mettre le champs adressLocality dans un objet address, il suffit d'appuyer à droite du Bouton Append et de selectionner un objet.
 On pourra par la suite y ajouter des champs comme on l'a fait précédemment.
 
-```json
+```js
 id : $.id
 email : $.fields.Contact
 address {
@@ -30,10 +34,31 @@ address {
 ```
 
 donnera donc : 
-`{ id : "2", email : "biobuutz@gmail.com", address { addressLocality : "Dar es salaam" } }`
+`{ id : "2", email : "biobuutz@gmail.com", address { addressLocality : "Dar es Salaam" } }`
 
-Prenons également cette donnée en exemple : 
-`{ id : "3" , city : "Villenave d'Ornon" }`
+#### Modification de la donnée
+
+On peut également réaliser des traitements sur la donnée, comme lui demander si elle contient bien un signe '@' pour une adresse mail, mettre toutes les valeurs d'un champs en minuscule etc..
+On commencera alors le traitement par `=` et on mettra le champs entre `{}`.
+
+Reprenons cette donnée : 
+`{ id : "2", fields { city : "Dar es Salaam", contact : "biobuutz@gmail.com" } }`
+
+Si l'on souhaite que le champs "Dar es Salaam" apparaisse en minuscule, on peut faire : 
+
+```js
+id : $.id
+email : $.fields.Contact
+addressLocality : ={$.fields.City}.toLowerCase()
+```
+
+On obtiendra : 
+`{ id : "2", fields { city : "dar es salaam", contact : "biobuutz@gmail.com" } }`
+
+* Pour mettre un champs par défaut quand la valeur du champs est vide on peut faire : 
+`email : ={$.fields.Contact} ? {$.fields.Contact} : 'Autre'`
+* Pour vérifier si les valeurs d'un champs contiennent un signe '@' et ne pas renvoyer la valeur si il n'y en a pas :
+`email : ={$.fields.Contact}.includes('@') ? {$.fields.Contact} : '' `
 
 ### Fonctionnement technique 
 
