@@ -1,6 +1,6 @@
 _à renommer HTTP Consumer_
 
-Ce composant permet de créer des API HTTP supportant tous les verbes HTTP (Get, Post, Patch, Put, Delete).
+Crée des API HTTP supportant tous les verbes HTTP (Get, Post, Patch, Put, Delete).
 
 ### Exemple 
 
