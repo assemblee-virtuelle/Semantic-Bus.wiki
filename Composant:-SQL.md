@@ -2,6 +2,9 @@ _à compléter_
 
 Interroge une base de données SQL.
 
+###Exemple
+
+
 ### Fonctionnement technique
 
 Voici les bases de données supportées par Sequelize :
