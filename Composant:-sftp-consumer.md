@@ -4,7 +4,7 @@ Interroge un fichier mis à disposition sur un serveur FTP.
 
 ### Exemple
 
-### Fonctionnalités
+### Paramètres
 
 - **Host**:
 - **Port**:
