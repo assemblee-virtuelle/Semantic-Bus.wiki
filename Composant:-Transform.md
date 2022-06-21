@@ -59,6 +59,7 @@ On obtiendra :
 `email : ={$.fields.Contact} ? {$.fields.Contact} : 'Autre'`
 * Pour vérifier si les valeurs d'un champs contiennent un signe '@' et ne pas renvoyer la valeur si il n'y en a pas :
 `email : ={$.fields.Contact}.includes('@') ? {$.fields.Contact} : '' `
+* Pour donner une valeur constante au champs on peut faire `email : marshmallow@gmail.com` sans mettre le signe $ !
 
 ### Fonctionnement technique 
 
