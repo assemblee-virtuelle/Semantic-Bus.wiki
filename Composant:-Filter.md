@@ -5,6 +5,8 @@ Filtre les données. Seules les données qui passent le filtres seront passées 
 Pour ajouter des objets ou des tableaux, lorsque vous appuyez sur le petit carré en haut à droite à l'intérieur du carré bleu, appuyer sur la flèche à droite du bouton "Append" et précisez Array pour tableau, Object pour objet et String pour affecter une valeur à un champs.
 Dans l'exemple ci-dessous seuls les objets dont le `champ_1` vaut "Oui" mais le `champ_2` ne vaut pas "Oui" passeront le filtre.
 
+$eq signifie égal à et $ne n'est pas égal à, $ exists interroge sur l'existence d'un champs.
+
 ```
 {
   "$and": [
@@ -50,6 +52,24 @@ Voici un autre exemple spécifiant que les objet error de l'objet address.lat ou
 }
 ```
 
+Lorsqu'il n'y a qu'un seul champs à filtrer on peut procéder de cette manière : 
+
+```
+{
+ addressString {
+  $ne : adresse
+ }
+}
+```
+
+On peut également utiliser la clause `$where`
+Ici par exemple on vérifie qu'un champs n'est pas non défini à l'aide du mot clé `this` : 
+
+```
+{
+ $where : this.mail != undefined
+}
+```
 
 ### Fonctionnement technique
 
