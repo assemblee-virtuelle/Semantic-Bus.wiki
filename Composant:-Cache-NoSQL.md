@@ -1,4 +1,4 @@
-Mettre en cache les données pour pouvoir les réinterroger plus tard.
+Met en cache les données pour pouvoir les réinterroger plus tard.
 
 ### Fonctionnement technique
 
