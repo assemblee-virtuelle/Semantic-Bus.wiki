@@ -1,9 +1,8 @@
 Filtre les données. Seules les données qui passent le filtres seront passées au composant suivant.
 
-Utilise la syntaxe de la librairie Sift (https://github.com/crcn/sift.js) pour déterminer les conditions.
+### Exemples
 
-### Exemple
-
+Pour ajouter des objets ou des tableaux, lorsque vous appuyez sur le petit carré en haut à droite à l'intérieur du carré bleu, appuyer sur la flèche à droite du bouton "Append" et précisez Array pour tableau, Object pour objet et String pour affecter une valeur à un champs.
 Dans l'exemple ci-dessous seuls les objets dont le `champ_1` vaut "Oui" mais le `champ_2` ne vaut pas "Oui" passeront le filtre.
 
 ```
@@ -23,7 +22,40 @@ Dans l'exemple ci-dessous seuls les objets dont le `champ_1` vaut "Oui" mais le 
 }
 ```
 
-### Branches
+Pour avoir plusieurs conditions de filtrage, il faut utiliser un objet "$or" ou "$and" qui se décompose en un tableau de 2 ou plusieurs éléments.
+"$and" permettra d'accumuler les filtres alors que "$or" permettra de choisir les données correspondantes à un des filtres.
+
+Voici un autre exemple spécifiant que les objet error de l'objet address.lat ou adress.long ne doivent pas exister
+
+```
+{
+ $or [
+  {
+    adress.lat {
+     error {
+       $exists : false
+    }
+   }
+  }
+
+  {
+    adress.long {
+     error {
+       $exists : false
+    }
+   }
+  }
+
+ ]
+}
+```
+
+
+### Fonctionnement technique
+
+Utilise la syntaxe de la librairie Sift (https://github.com/crcn/sift.js) pour déterminer les conditions.
+
+#### Branches
 
 Il est possible d'utiliser deux composants Filter pour appliquer un traitement différent à des objets.
 
