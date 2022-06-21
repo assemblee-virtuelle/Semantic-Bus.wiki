@@ -1,4 +1,4 @@
-Permet de préciser le niveau de profondeur de traitement du flux de la grappe d’objets qui s'appliquera sur le prochain bloc de traitement des données. 
+Précise le niveau de profondeur de traitement du flux de la grappe d’objets qui s'appliquera sur le prochain bloc de traitement des données. 
 
 ### Exemple
 
