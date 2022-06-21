@@ -1,4 +1,4 @@
-Permet de transformer un tableau de tableaux en un seul tableau.
+Transformer un tableau de tableaux en un unique tableau.
 
 ### Fonctionnement technique
 
