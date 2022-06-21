@@ -1,4 +1,4 @@
-Remplace les valeurs d'un champs de donnée par une autre valeur à la manière d'un tableau de correspondance.
+Remplace les valeurs d'un champs présent dans les données par une autre valeur à la manière d'un tableau de correspondance.
 
 ### Exemple
 
