@@ -16,6 +16,5 @@ Envoie les données une par une au composant suivant (B). Lorsque le traitement 
 ### Paramètres
 
 - **Chemin à inspecter pour les traitements qui suivent**: Si vide, l'objet entier sera envoyé. Si un chemin est spécifié (voir le composant [Deeper-focus](https://github.com/assemblee-virtuelle/Semantic-Bus/wiki/Composant:-deeper-focus) pour la syntaxe), seule cette partie du composant sera transmise pour traitement au composant suivant (B). Cependant, le composant C recevra les objets en entier.
-
 - **Nombre de traitements parallèles**: Par défaut 1. Nombre d'objets à envoyer en même temps au composant suivant.
 
