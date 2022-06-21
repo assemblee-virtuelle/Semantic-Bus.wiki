@@ -65,6 +65,11 @@ On obtiendra :
 Ce composant est capable de transformer la structure des données. Il se paramètre grâce à un objet de transformation qui décrit comment transformer la structure.
 Il est basé sur cette librairie : https://www.npmjs.com/package/jsonpath-object-transform
 
+### Mise en garde ⚠️ 
+
+* Lorsque le nom d'un champ contient des majuscules/des espaces il faut les préciser.
+Par exemple avec un champs `ZIP code` pour la transformation on aura `postalCode : $.fields.ZIP code` 
+
 ### Paramètres
 
 - **Détail des évaluations**: 
