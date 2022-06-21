@@ -12,7 +12,7 @@ Prenons ces trois données en entrée :
 ```
 
 Si l'on souhaite remplacer toutes les valeurs des champs categories on va procéder comme ceci.
-Il suffira d'appuyer sur ignorer les majuscules puis sur ignorer les accents puis d'appuyer 5 fois sur "Ajouter une valeur".
+Il suffira d'appuyer sur "ignorer la valeur source", sur "ignorer les majuscules", sur "ignorer les accents" puis d'appuyer 5 fois sur "Ajouter une valeur".
 On rentrera les valeurs "nourrir" (on le rentre deux fois car on souhaite avoir deux valeurs de sortie pour la catégorie "nourrir") puis "culture", "former" et "bio"  dans chacune des cases en "Valeur d'entrée".
 Il suffit ensuite de nommer les valeurs de sortie de chacune des valeurs des champs.
 
