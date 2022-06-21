@@ -8,7 +8,7 @@ Si on veut lire des données provenant de cette url : `https://grappe.io/75tzO9h
 Pour afficher les données il suffit d'appuyer sur "Persistance du processus (payant)" en haut à droite du composant.
 Puis sur le petit logo jaune en revenant à la chaîne de composants. Si ça a fonctionné, des données apparaissent.
 
-### Paramètres : 
+### Paramètres 
 
 - **Url externe où envoyer les données**: L'url de l'API grâce à laquelle on va pouvoir créer, lire, modifier, corriger, supprimer des données.
 - **Corps de requête vide**: Il faut valider l'option lors d'une requête Get par exemple.
