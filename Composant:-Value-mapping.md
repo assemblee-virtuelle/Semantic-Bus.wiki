@@ -38,7 +38,7 @@ Après avoir entré tous les paramètres, on obtiendra ce résultat :
 
 ### Paramètres 
 
-- **Ignorer la valeur source**: 
+- **Ignorer la valeur source**: Permet de garder uniquement la "nouvelle valeur du champs" et non "l'ancienne valeur et la nouvelle".
 - **Ignorer les majuscules**: Permet de réaliser le mapping de propriétés sans tenir compte des majuscules.
 - **Ignorer les accents**: Permet de réaliser le mapping de propriétés sans tenir compte des accents.
 - **Ajouter une valeur**: Permet d'ajouter une propriété et d'y assigner une (pour pouvoir 
