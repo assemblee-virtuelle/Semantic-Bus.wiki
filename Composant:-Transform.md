@@ -63,7 +63,8 @@ On obtiendra :
 
 ### Fonctionnement technique 
 
-Ce composant est capable de transformer la structure des données. Il se paramètre grâce à un objet de transformation qui décrit comment transformer la structure.
+Le composant Transform liste des opérations à effectuer pour chaque donnée fournie en entrée.
+Il est capable de transformer la structure des données. Il se paramètre grâce à un objet de transformation qui décrit comment transformer la structure.
 Il est basé sur cette librairie : https://www.npmjs.com/package/jsonpath-object-transform
 
 ### Mise en garde ⚠️ 
