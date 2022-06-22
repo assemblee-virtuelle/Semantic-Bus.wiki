@@ -16,3 +16,4 @@ Puis sur le petit logo jaune en revenant à la chaîne de composants. Si ça a f
 - **Méthode** : Le "verbe" HTTP qui déterminera la nature de la requête, par exemple : Get, Post, Patch, Put, Delete.
 - **Content-type de réponse forcé**: Type de contenu récupéré souhaité, par exemple `application/json`.
 - **Header**: Informations supplémentaires pouvant être rajoutées lors d'une requête, par exemple `Accept-Encoding : gzip`.
+- **Composant qui tient le flux principal**: Sert à préciser quel composant de la chaine de données contient le flux de données principal
