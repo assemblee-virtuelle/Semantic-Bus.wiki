@@ -3,7 +3,7 @@ Remplace les valeurs d'un champs présent dans les données par une autre valeur
 ### Exemple
 
 Prenons ces trois données en entrée : 
-```json
+```js
 { 
    { name : "Cybelle Planète", categories : "Nourrir" }, 
    { name : "Costumotek", categories : "culture" }, 
@@ -19,7 +19,7 @@ Il suffit ensuite de nommer les valeurs de sortie de chacune des valeurs des cha
 `nourrir = "ag_al", nourrir = "e_s_s", culture = "cultu", former = "forma", bio = "ag_al"`
 
 Après avoir entré tous les paramètres, on obtiendra ce résultat : 
-```json
+```js
 { 
    { name : "Cybelle Planète", categories : "ag_al, e_s_s" }, 
    { name : "Costumotek", categories : "cultu" }, 
