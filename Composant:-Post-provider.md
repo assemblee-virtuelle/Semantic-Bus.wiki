@@ -12,5 +12,7 @@ En sauvegardant, l'url d'accès à la nouvelle API (`https://grappe.io/data/api/
 
 ### Paramètres : 
 
-- **Composant qui tient le flux principal**: Sert à préciser quel composant de la chaine de données contient le flux de données principal
 - **Clé de l'api**: Il faut écrire du texte à la fin de la clé pour compléter sa, sauvegarder et recharger la page pour voir l'URL de l'API s'afficher en entière
+- **Url de l'API**: Url générée après avoir entré du texte à la fin de la clé de l'API.
+- **Content-type**: Type de contenu de la requête HTTP, par exemple `application/json`.
+- **Composant qui tient le flux principal**: Sert à préciser quel composant de la chaine de données contient le flux de données principal
