@@ -23,23 +23,23 @@ Après être passées par le composant d'unicité en mettant "key" en champs d'u
 ```js
 {
  key {
-  key : "bio"
+  key : "bio",
   data {}
  },
  key {
-  key : "écologie"
+  key : "écologie",
   data {}
  },
  key {
-  key : "nourrir"
+  key : "nourrir",
   data {}
  },
  key {
-  key : "com"
+  key : "com",
   data {}
  },
  key {
-  key : "énergie"
+  key : "énergie",
   data {}
  }
 }
