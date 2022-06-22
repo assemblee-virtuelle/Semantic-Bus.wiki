@@ -1,3 +1,5 @@
+_Le composant Aggregate renvoit vers cette page_
+
 Interroge l'API **Google Geocode** pour trouver une latitude et une longitude à partir d'une adresse contenue dans chaque donnée.
 
 ### Exemple 
