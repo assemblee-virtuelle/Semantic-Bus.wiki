@@ -1,1 +1,1 @@
-_Ancien composant de [Transformation](https://github.com/assemblee-virtuelle/Semantic-Bus/wiki/Composant:-Transform)_
+_ne fonctionne pas? Voir la documentation de [Transformation](https://github.com/assemblee-virtuelle/Semantic-Bus/wiki/Composant:-Transform)_
