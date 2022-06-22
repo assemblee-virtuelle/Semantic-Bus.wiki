@@ -1,4 +1,4 @@
-_à renommer HTTP Consumer?_
+_à renommer HTTP Consumer, HTTP Provider?_
 
 #### HTTP Consumer
 Créé des API HTTP supportant tous les verbes HTTP (Get, Post, Patch, Put, Delete).
