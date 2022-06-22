@@ -9,7 +9,18 @@ Le premier flux A contient des données qui ressemblent à ça :
 
 ```js
 {
- thesaurus-id
+ {
+  thesaurus-id : "filiereeconomique-17",
+  corpus-id : "structure-2"
+ },
+ {
+  thesaurus-id : "filiereeconomique-12",
+  corpus-id : "structure-2"
+ },
+ {
+  thesaurus-id : "filiereeconomique-16",
+  corpus-id : "structure-2"
+ }
 }
 ```
 
@@ -17,7 +28,18 @@ Et le deuxième flux B des données ressemblant à ça :
 
 ```js
 {
- id
+  {
+   id : "filiereeconomique-17",
+   lib : "Santé, social, emploi" 
+  },
+  {
+   id : "filiereeconomique-12",
+   lib : "Edition, Information et communication, publicité" 
+  },
+  {
+   id : "filiereeconomique-16",
+   lib : "Enseignement, formation, études/projet" 
+  }
 }
 ```
 
