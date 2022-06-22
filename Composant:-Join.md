@@ -5,19 +5,56 @@ Complète un flux par un second en se basant sur un champ du 1er et un identifia
 ### Exemple
 
 Prenons des données de deux composants en entrée.
-Le premier flux contient des données qui ressemblent à ça : 
+Le premier flux A contient des données qui ressemblent à ça : 
 
 ```js
 {
- 
+ thesaurus-id
 }
 ```
 
-Et le deuxième flux des données ressemblant à ça : 
+Et le deuxième flux B des données ressemblant à ça : 
 
 ```js
 {
+ id
+}
+```
 
+Afin de savoir quel composant est le bon quand ils sont du même type, vous pouvez leur donner un nom lorsque vous les paramétrez.
+Nous avons un premier flux de données finissant par un composant "Value Mapping A" et nous avons un second flux de données finissant par un composant "Value Mapping B".
+
+Nous allons sélectionner "Value from Path A" dans "Composant qui contient le flux principal" et "Value from Path B" dans "Composant qui contient le flux secondaire".
+Puis entrer "thesaurus-id" dans "Champs du composant principal", "id" dans "Champs du composant secondaire" et "resultat" comme nom de la propriété accueillant le flux secondaire.
+
+Le résultat ressemblera à ça : 
+
+```js
+{
+ {
+  thesaurus-id : "filiereeconomique-17",
+  corpus-id : "structure-2",
+  resultat {
+   id : "filiereeconomique-17",
+   lib : "Santé, social, emploi"
+  }
+ },
+ {
+  thesaurus-id : "filiereeconomique-12",
+  corpus-id : "structure-2",
+  resultat {
+   id : "filiereeconomique-12",
+   lib : "Edition, Information et communication, publicité"
+  }
+ },
+ {
+  thesaurus-id : "filiereeconomique-16",
+  corpus-id : "structure-2",
+  resultat {
+   id : "filiereeconomique-16",
+   lib : "Enseignement, formation, études/projet"
+  }
+ }
 }
 ```
 
