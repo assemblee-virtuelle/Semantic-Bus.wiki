@@ -17,7 +17,7 @@ Puis sur le petit logo jaune en revenant à la chaîne de composants. Si ça a f
 On peut utiliser ce composant à la fin de notre flux de données pour le rendre accessible par une API à d'autres personnes.
 Son url commencera par `https://grappe.io/data/api/` suivi de chiffres et de lettres et du texte qu'on souhaitera mettre à la fin de la case du paramètre "Clé de l'api".
 Ainsi si on décider d'appeler sa clé "saveur d'orient" on écrira ceci à la fin de la clé.
-En sauvegardant, l'url d'accès à la nouvelle API (`https://grappe.io/data/api/1234d5c6ab7d8e9101` apparait dans "Url de l'API" et vous pouvez y accéder en cliquant dessus.
+En sauvegardant, l'url d'accès à la nouvelle API (`https://grappe.io/data/api/1234d5c6ab7d8e9101`) apparait dans "Url de l'API" et vous pouvez y accéder en cliquant dessus.
 
 ### Paramètres : 
 
