@@ -11,8 +11,8 @@ Puis sur le petit logo jaune en revenant à la chaîne de composants. Si ça a f
 ### Paramètres 
 
 - **Url externe où envoyer les données**: L'url de l'API grâce à laquelle on va pouvoir créer, lire, modifier, corriger, supprimer des données.
-- **Corps de requête vide**: Il faut valider l'option lors d'une requête Get par exemple.
+- **Corps de requête vide**: ne pas remplir le body de la requete avec le flux. Généralement utilisé pour les requettes GET par exemple.
 - **Content-type**: Type de contenu de la requête HTTP, par exemple `application/json`.
 - **Méthode** : Le "verbe" HTTP qui déterminera la nature de la requête, par exemple : Get, Post, Patch, Put, Delete.
-- **Content-type de réponse forcé**: Type de contenu récupéré souhaité, par exemple `application/json`.
+- **Content-type de réponse forcé**: Dans le as ou la requête ne retourne pas de content-type, il est posible de le forcer ici. Par exemple `application/json`.
 - **Header**: Informations supplémentaires pouvant être rajoutées lors d'une requête, par exemple `Accept-Encoding : gzip`.
