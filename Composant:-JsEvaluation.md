@@ -23,6 +23,11 @@ Et si l'on souhaite transformer toutes les valeurs du champs "key" en minuscule 
 {$.key}.toLowerCase();
 ```
 
+Si l'on souhaite tester la commande : 
+```javascript
+console.log('test');
+```
+
 Si on applique `{$.key}.toLowerCase();` sur notre donnée, on obtiendra par exemple : 
 ```javascript
 0 : cartographie des acteurs de la bifurcation - guingamp climat
@@ -31,6 +36,7 @@ Si on applique `{$.key}.toLowerCase();` sur notre donnée, on obtiendra par exem
 ### Mise en garde ⚠️ 
 
 * N'oubliez pas d'utiliser un composant Deeper Focus si nécessaire avant son utilisation.
+* Il ne faut pas mettre de signe = au début de la commande et ne pas oublier le ; à la fin !
 
 ### Paramètres
 
