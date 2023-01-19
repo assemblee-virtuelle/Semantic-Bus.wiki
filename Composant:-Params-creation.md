@@ -55,6 +55,7 @@ L'API interne va alors traiter les données :
 ### Suite : 
 
 En général, il faudra créer une partie spécifique à la première initialisation avec l'url de l'API source contenant les premières données. 
+Pour le traitement des données on pourra soit le réaliser durant la boucle itérative soit à la fin quand on a accès à toutes les données.
 
 ## Conseil
 
