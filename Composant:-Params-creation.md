@@ -24,6 +24,11 @@ L'API interne va alors traiter les données :
 - on définit un critère de fin d'itération
 - on teste ce critère 
 - si l'appel doit être continué, on appelle notre API interne sinon on renvoie un tableau vide
+
+Voici ce qu'il se passe lors de l'appel de l'API interne : 
+
+![recursivite_bus-Page-3 drawio](https://user-images.githubusercontent.com/63355855/214236560-808b59e2-275f-4de2-806f-cc3b2f4b7cd6.png)
+
 3. Nos données sont agrégées à chaque passage dans le flux de traitement de l'API interne.
 4. Si un tableau vide a été renvoyé, on renvoie l'intégralité des données provenant de l'API externe.
 5. Notre API interne est désormais utilisable et elle contient toutes les données de l'API externe ! 
@@ -31,7 +36,6 @@ L'API interne va alors traiter les données :
 ## Composants utilisés  
 
 ![grappe_schema_composants](https://user-images.githubusercontent.com/63355855/213409293-056a7a6f-e5aa-490a-990f-b7a88a775f7d.png)
-
 
 - 1er Http consumer : Get sur {£.body.urlNext} qui sera notre url de l'API externe.
 
