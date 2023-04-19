@@ -28,6 +28,9 @@ Le timestamp doit être de cette forme ``
 
 ### 3. Requêtage des données
 
+Le requêtage des données s'effectue avec un langage créé par Influxdb qui s'appelle Flux.
+[Nous vous invitons à aller voir la documentation influxdb sur le sujet.](https://docs.influxdata.com/influxdb/v2.7/query-data/get-started/)
+
 Pour le requêtage il suffit d'insérer une requête de cette forme : 
 ```
 from(bucket:"Prats") 
