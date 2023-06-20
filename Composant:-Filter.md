@@ -93,6 +93,9 @@ et pour filtrer deux conditions on peut utiliser `&&` :
 
 Utilise la syntaxe de la librairie Sift (https://github.com/crcn/sift.js) pour déterminer les conditions.
 
+**Warning**
+Le composant Filter ne fonctionne que sur des tableaux d'objets.
+
 #### Branches
 
 Il est possible d'utiliser deux composants Filter pour appliquer un traitement différent à des objets.
