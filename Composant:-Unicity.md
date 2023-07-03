@@ -18,7 +18,7 @@ Si on prend ces données :
 }
 ```
 
-Après être passées par le composant d'unicité en mettant "key" en champs d'unicité, on aura
+Après être passées par le composant d'unicité sans mettre de champs d'unicité, on aura
 
 ```js
 {
@@ -49,6 +49,4 @@ Comme on peut le voir, tous les doublons ont disparu! Il suffit ensuite de passe
 Le composant peut également servir à supprimer des données qui aurait le même ID par exemple.
 
 ### Paramètres 
-
-- **Champs de source**: Non obligatoire. 
 - **Champs d'unicité**: Champs choisi sur lequel réaliser l'unicité. Il peut y en avoir un ou plusieurs.
