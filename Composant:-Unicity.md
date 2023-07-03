@@ -34,6 +34,7 @@ Comme on peut le voir, tous les doublons ont disparu!
 
 ## champs d'unicité
 Il est possible d'appliquer l'unictité à un tableau d'objet en précisant quels champs doiventn servir à être comparé pour determiner des objects uniques. Dans ce cas, les champs communs seront attribué à la propriété "key" et le reste des données seront reporté dans la propriété data sous fore de tableau pour chaque propriété. Il est possible d'appliquer un composant "property matrix" pour obtenir un tableau d'objet plutot un tableau pour chaque propriété.
+```js
 [
  "key":{
       champUnicite1:value1,
@@ -44,6 +45,7 @@ Il est possible d'appliquer l'unictité à un tableau d'objet en précisant quel
       champ4:[value3.2,value4.2,value5.2]
 }
 ]
+```
 
 ## Paramètres 
 - **Champs d'unicité**: Champs choisi sur lequel réaliser l'unicité. Il peut y en avoir un ou plusieurs.
