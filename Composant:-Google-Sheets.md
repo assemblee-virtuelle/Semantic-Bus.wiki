@@ -1,9 +1,14 @@
-`<div>allo</div>`
+```diff
+- ATTENTION, Ce composant n'est plus supporté. La librairie sheetrock utilisée n'est plus compatible avec les derniere version de linux alpine utilisé par le Bus Sémantique. Pour récupérer des données d'un sheet google 2 soultions sont possibles:
+dfs
+fsdfdsfsdf
 
-```html
-   <div style="background-color: yellow; padding: 10px; border: 2px solid orange; border-radius: 5px;">Ceci est un encart de couleur !</div>
+- - passer par un intermédiare comme nocodeAPI ou un instance n8n
+- - utliser l'API V4 de google avec une apikey. L'API V3 n'est plus disponible.
 ```
-<div style="background-color: yellow; padding: 10px; border: 2px solid orange; border-radius: 5px;">Ceci est un encart de couleur !</div>
+## utilisation de l'API V4
+
+## Ancienne documentation obsolète
 
 Interroge une feuille de calcul Google Sheets qui fournit un flux JSON.
 La requête utilise ce langage : https://developers.google.com/chart/interactive/docs/querylanguage .
