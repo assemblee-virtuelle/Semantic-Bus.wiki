@@ -1,5 +1,8 @@
 `<div>allo</div>`
 
+```html
+   <div style="background-color: yellow; padding: 10px; border: 2px solid orange; border-radius: 5px;">Ceci est un encart de couleur !</div>
+```
 <div style="background-color: yellow; padding: 10px; border: 2px solid orange; border-radius: 5px;">Ceci est un encart de couleur !</div>
 
 Interroge une feuille de calcul Google Sheets qui fournit un flux JSON.
