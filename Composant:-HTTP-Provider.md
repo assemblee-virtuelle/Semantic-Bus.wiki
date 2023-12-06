@@ -9,7 +9,7 @@ On peut décider de mettre des données dans la requête ou non avec le paramèt
 On peut utiliser ce composant à la fin de notre flux de données pour le rendre accessible par une API à d'autres personnes. Son url commencera par https://grappe.io/data/api/ suivi de chiffres et de lettres et du texte qu'on souhaite mettre à la fin de la case du paramètre Clé de l'api". Ainsi si on décide d'appeler sa clé "saveur d'orient" on écrira ceci à la fin de la clé. En sauvegardant, l'url d'accès à la nouvelle API (https://grappe.io/data/api/1234d5c6ab7d8e9101) apparaît dans "Url de l'API" et vous pouvez y accéder en cliquant dessus.
 ****
 
-# Mise en Garde
+# Mise en Garde ⚠️
 * Il faut sauvegarder et recharger la page pour voir l'URL de l'API s'afficher en entière.
 
 # Paramètres
