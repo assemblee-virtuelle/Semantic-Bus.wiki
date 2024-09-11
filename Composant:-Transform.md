@@ -8,10 +8,12 @@ Prenons cette donnée en exemple :
 `{ id : "2", fields { city : "Dar es salaam", contact : "biobuutz@gmail.com" } }`
 
 Si l'on souhaite que les champs city et contact soient renommés en "addressLocality" et en "email", il suffit d'appuyer à droite dans le carré bleu, sur "append" deux fois et de rentrer ceci : 
-```js
-id : $.id
-email : $.fields.Contact
-addressLocality : $.fields.City
+```json
+{
+"id" : "$.id"
+"email" : "$.fields.Contact"
+"addressLocality" : "$.fields.City"
+}
 ```
 
 Vous noterez que pour accéder à un champs il suffit de faire `$.champs`.
