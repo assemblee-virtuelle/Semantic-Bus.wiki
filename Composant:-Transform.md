@@ -37,7 +37,7 @@ Ce qui donnera comme résultat :
 #### Réorganiser la donnée
 
 Si l'on souhaite mettre le champs adressLocality dans un objet address, il suffit d'appuyer à droite du Bouton Append et de selectionner un objet.
-On pourra par la suite y ajouter des champs comme on l'a fait précédemment.
+On pourra ensuite y ajouter des champs comme on l'a fait précédemment.
 
 ```json
 {"id" : "$.id"
@@ -51,8 +51,11 @@ On pourra par la suite y ajouter des champs comme on l'a fait précédemment.
 donnera donc : 
 ```json
 { "id" : "2",
- "email" : "biobuutz@gmail.com", "address" : { "addressLocality" : "Dar es Salaam" }
- }
+ "email" : "biobuutz@gmail.com",
+  "address" :{
+   "addressLocality" : "Dar es Salaam"
+  }
+}
 ```
 #### Modification de la donnée
 
@@ -60,14 +63,24 @@ On peut également réaliser des traitements sur la donnée, comme lui demander 
 On commencera alors le traitement par `=` et on mettra le champs entre `{}`.
 
 Reprenons cette donnée : 
-`{ id : "2", fields { city : "Dar es Salaam", contact : "biobuutz@gmail.com" } }`
+```json
+{
+ "id" : "2",
+ "fields" : {
+  "city" : "Dar es Salaam",
+  "contact" : "biobuutz@gmail.com"
+ }
+}
+```
 
 Si l'on souhaite que le champs "Dar es Salaam" apparaisse en minuscule, on peut faire : 
 
-```js
-id : $.id
-email : $.fields.Contact
-addressLocality : ={$.fields.City}.toLowerCase()
+```json
+{
+ "id" : "$.id",
+ "email" : "$.fields.Contact",
+ "addressLocality" : "={$.fields.City}.toLowerCase()"
+}
 ```
 
 On obtiendra : 
