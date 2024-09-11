@@ -39,17 +39,21 @@ Ce qui donnera comme résultat :
 Si l'on souhaite mettre le champs adressLocality dans un objet address, il suffit d'appuyer à droite du Bouton Append et de selectionner un objet.
 On pourra par la suite y ajouter des champs comme on l'a fait précédemment.
 
-```js
-id : $.id
-email : $.fields.Contact
-address {
- addressLocality : $.fields.City
+```json
+{"id" : "$.id"
+ "email" : "$.fields.Contact"
+ "address" {
+  "addressLocality" : "$.fields.City"
+ }
 }
 ```
 
 donnera donc : 
-`{ id : "2", email : "biobuutz@gmail.com", address { addressLocality : "Dar es Salaam" } }`
-
+```json
+{ "id" : "2",
+ "email" : "biobuutz@gmail.com", "address" : { "addressLocality" : "Dar es Salaam" }
+ }
+```
 #### Modification de la donnée
 
 On peut également réaliser des traitements sur la donnée, comme lui demander si elle contient bien un signe '@' pour une adresse mail, mettre toutes les valeurs d'un champs en minuscule etc..
