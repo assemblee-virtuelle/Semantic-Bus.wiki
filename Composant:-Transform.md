@@ -5,7 +5,17 @@ Transforme un objet par mapping grâce à un objet transformation.
 #### Changer le nom des champs
 
 Prenons cette donnée en exemple : 
-`{ id : "2", fields { city : "Dar es salaam", contact : "biobuutz@gmail.com" } }`
+```json
+{ "id" : "2", 
+"fields" :
+  {
+    "city" : "Dar es salaam",
+   "contact" : "biobuutz@gmail.com"
+  }
+}"
+```
+
+
 
 Si l'on souhaite que les champs city et contact soient renommés en "addressLocality" et en "email", il suffit d'appuyer à droite dans le carré bleu, sur "append" deux fois et de rentrer ceci : 
 ```json
