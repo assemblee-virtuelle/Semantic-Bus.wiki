@@ -12,7 +12,7 @@ Prenons cette donnée en exemple :
     "city" : "Dar es salaam",
    "contact" : "biobuutz@gmail.com"
   }
-}"
+}
 ```
 
 
@@ -30,7 +30,9 @@ Vous noterez que pour accéder à un champs il suffit de faire `$.champs`.
 Et pour accéder à un objet au sein de notre donnée, il suffit de mettre son nom après un signe "$" et de mettre le nom du champs recherché par la suite : `$.objet.champs`.
 
 Ce qui donnera comme résultat : 
-`{ id : "2", email : "biobuutz@gmail.com", addressLocality : "Dar es Salaam" }`
+```json
+{ "id" : "2", "email" : "biobuutz@gmail.com", "addressLocality" : "Dar es Salaam" }
+```
 
 #### Réorganiser la donnée
 
