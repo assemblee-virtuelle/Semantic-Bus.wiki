@@ -92,19 +92,8 @@ On obtiendra :
 `email : ={$.fields.Contact}.includes('@') ? {$.fields.Contact} : '' `
 * Pour donner une valeur constante au champs on peut faire `email : marshmallow@gmail.com` sans mettre le signe $ !
 
-### Fonctionnement technique 
-
-Le composant Transform liste des opérations à effectuer pour chaque donnée fournie en entrée.
-Il est capable de transformer la structure des données. Il se paramètre grâce à un objet de transformation qui décrit comment transformer la structure.
-Il est basé sur cette librairie : https://www.npmjs.com/package/jsonpath-object-transform
-
 ### Mise en garde ⚠️ 
-
-* Lorsque le nom d'un champ contient des majuscules/des espaces il faut les préciser.
-Par exemple avec un champs `ZIP code` pour la transformation on aura `postalCode : $.fields.ZIP code` 
+* les chemins d'accès aux propriétés sont case sensitive
 
 ### Paramètres
-
-- **Détail des évaluations**: 
 - **Conserver les champs de la source**: Permet de conserver les anciens champs de la source de données.
-- **Version du Transformer**: V1 ou V2, les transformers agissent de manières différentes, la V2 étant la plus récente.
