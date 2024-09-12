@@ -11,6 +11,10 @@ On peut utiliser ce composant à la fin de notre flux de données pour le rendre
 
 # Mise en Garde ⚠️
 * Il faut sauvegarder et recharger la page pour voir l'URL de l'API s'afficher en entière.
+# spécificité
+## ICS
+https://github.com/nibdo/ical-js-parser
+
 
 # Paramètres
 * **Clé de l'api**:  nom de l’API
