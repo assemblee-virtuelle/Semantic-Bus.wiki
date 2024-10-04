@@ -6,7 +6,7 @@
 ## utilisation de l'API V4
 ### url
 l'url à utiliser est de la forme
-`https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values/${range}?key=${apiKey}`
+`https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values/${tab}?key=${apiKey}`
 - spreadsheetId : l'identifiant de votre spreadSheet que vous pouvez trouver dans l'url de celle-ci `https://docs.google.com/spreadsheets/d/spreadsheetId`
 - range : nom de la feuille
 - apiKey : google impose desormais de disposer d'un apiKey pour identifier qui exploite l'API. [créer et utiliser une clef d'API](https://cloud.google.com/docs/authentication/api-keys?hl=fr)
