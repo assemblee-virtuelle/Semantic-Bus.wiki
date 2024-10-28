@@ -1,7 +1,7 @@
 ```diff
 - ATTENTION, Ce composant n'est plus supporté. La librairie sheetrock utilisée n'est plus compatible avec les derniere version de linux alpine utilisé par le Bus Sémantique. Pour récupérer des données d'un sheet google,  2 solutions sont possibles:
 - * passer par un intermédiare comme nocodeAPI ou un instance n8n
-- * utliser l'API V4 de google avec une apikey. L'API V3 n'est plus disponible.
+- * utliser l'API V4 de google avec une apikey. L'API V3 n'est plus disponible (composant HTTP Consumer)
 ```
 ## utilisation de l'API V4
 ### url
@@ -36,7 +36,15 @@ si vous voulez retrouver les nom de colonne habituel, vous devez passer par un t
   "G": "$.6",
   "H": "$.7",
   "I": "$.8",
-...
+  "J": "$.9",
+  "K": "$.10",
+  "L": "$.11",
+  "M": "$.12",
+  "N": "$.13",
+  "O": "$.14",
+  "P": "$.15",
+  "Q": "$.16", 
+....
 }
 ```
 
