@@ -6,7 +6,8 @@ Transforme un objet par mapping grâce à un objet transformation.
 
 Prenons cette donnée en exemple : 
 ```json
-{ "id" : "2", 
+{ 
+"id" : "2", 
 "fields" :
   {
     "city" : "Dar es salaam",
