@@ -2,11 +2,42 @@ Interroge l'API **adresse.data.gouv.fr** pour trouver une latitude et une longit
 
 ### Exemple 
 
-Par exemple avec une donnée `{ street : "106 Rue Alexis Labro", postalCode : 33130, ville : "Bègles", country : "France" }` on entrera street dans Rue, postalCode dans Code Postal, city dans Ville et country dans Pays.
-Si on souhaite que la latitude et la longitude soit appelées lat et long, il suffit de le mettre dans les paramètres Latitude et Longitude.
-Ce qui nous donnera au final une donnée qui ressemble à ça : `{ street : "106 Rue Alexis Labro", postalCode : 33130, ville : "Bègles", country : "France", lat : "44.7873024", long : "-0.5603328 }"`
+Par exemple avec un objet  
+```js
+{
+    street : "106 Rue Alexis Labro",  
+    postCode : 33130,  
+    city : "Bègles",  
+    country : "France",
+    anotherKey : "anotherValue"
+}
+```
 
-### Mise en garde ⚠️ 
+On entrera :  
+    **street** dans le champ **Rue**,  
+    **postalCode** dans le champ **Code Postal**,  
+    **city** dans le champ **Ville**  
+    **country** le champ dans **Pays**
+
+On indiquera les noms souhaités des clés json dans les paramètres Latitude et Longitude, par exemple **lat** et **long**  
+
+![Capture d’écran](https://github.com/user-attachments/assets/c713f874-32f1-4bf4-ae84-273f51a168a5)
+
+Ce qui nous donnera au final un objet qui ressemble à ça :   
+```js
+{
+    street : "106 Rue Alexis Labro",
+    postalCode : 33130,
+    ville : "Bègles",
+    country : "France",
+    anotherKey : "anotherValue",
+    lat : "44.7873024",
+    long : "-0.5603328"
+}
+```
+**On notera que l'objet renvoyé et l'objet initial complété des deux nouvelles clés.**  
+
+### ⚠️ Mise en garde 
 
 * Cette API ne concerne que les données situées en France.
 
