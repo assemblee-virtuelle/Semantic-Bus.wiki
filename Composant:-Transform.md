@@ -1,5 +1,11 @@
 Transforme un objet par mapping grâce à un objet transformation.
 
+Utiliser `$.nomDuChamp` pour accéder à une donnée de l'objet en entrée  
+Utiliser `= ` pour effectuer des opérations  
+Utiliser `= {$.nomDuChamp}` pour accéder à une donnée de l'objet en entrée dans le cadre d'une opération  
+Utiliser `= {$.nomDuChamp}.nomFonctionJavascript()` pour appliquer une fonction  
+Utiliser `= test ? valeurSiVrai : valeurSiFaux` pour attribuer une valeur selon une condition  
+
 ## Exemples
 
 ### Changer le nom des champs
