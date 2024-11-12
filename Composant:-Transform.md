@@ -1,8 +1,8 @@
 Transforme un objet par mapping grâce à un objet transformation.
 
-### Exemples
+## Exemples
 
-#### Changer le nom des champs
+### Changer le nom des champs
 
 Prenons cette donnée en exemple : 
 ```json
@@ -10,7 +10,7 @@ Prenons cette donnée en exemple :
 "id" : "2", 
 "fields" :
   {
-    "city" : "Dar es salaam",
+   "city" : "Dar es salaam",
    "contact" : "biobuutz@gmail.com"
   }
 }
@@ -32,10 +32,14 @@ Et pour accéder à un objet au sein de notre donnée, il suffit de mettre son n
 
 Ce qui donnera comme résultat : 
 ```json
-{ "id" : "2", "email" : "biobuutz@gmail.com", "addressLocality" : "Dar es Salaam" }
+{ 
+"id" : "2",
+"email" : "biobuutz@gmail.com",
+"addressLocality" : "Dar es Salaam" 
+}
 ```
 
-#### Réorganiser la donnée
+### Réorganiser la donnée
 
 Si l'on souhaite mettre le champs adressLocality dans un objet address, il suffit d'appuyer à droite du Bouton Append et de selectionner un objet.
 On pourra ensuite y ajouter des champs comme on l'a fait précédemment.
@@ -58,7 +62,7 @@ donnera donc :
   }
 }
 ```
-#### Modification de la donnée
+### Modification de la donnée
 
 On peut également réaliser des traitements sur la donnée, comme lui demander si elle contient bien un signe '@' pour une adresse mail, mettre toutes les valeurs d'un champs en minuscule etc..
 On commencera alors le traitement par `=` et on mettra le champs entre `{}`.
@@ -85,16 +89,27 @@ Si l'on souhaite que le champs "Dar es Salaam" apparaisse en minuscule, on peut 
 ```
 
 On obtiendra : 
-`{ id : "2", fields { city : "dar es salaam", contact : "biobuutz@gmail.com" } }`
+`json 
+{ 
+id : "2",
+fields : {
+  city : "dar es salaam", 
+  contact : "biobuutz@gmail.com" 
+  }
+}`
 
 * Pour mettre un champs par défaut quand la valeur du champs est vide on peut faire : 
 `email : ={$.fields.Contact} ? {$.fields.Contact} : 'Autre'`
 * Pour vérifier si les valeurs d'un champs contiennent un signe '@' et ne pas renvoyer la valeur si il n'y en a pas :
 `email : ={$.fields.Contact}.includes('@') ? {$.fields.Contact} : '' `
 * Pour donner une valeur constante au champs on peut faire `email : marshmallow@gmail.com` sans mettre le signe $ !
+* Pour concatener plusieurs champs :
+`contact : = {$name} + " " + {$.fields.Contact} + " " + {$.fields.city}`
+![Capture d’écran 2024-11-12 021007 (Petit)](https://github.com/user-attachments/assets/2fdccca4-a434-4d31-811b-f5dda1beddd8)
+  `
 
-### Mise en garde ⚠️ 
+## Mise en garde ⚠️ 
 * les chemins d'accès aux propriétés sont case sensitive
 
-### Paramètres
+## Paramètres
 - **Conserver les champs de la source**: Permet de conserver les anciens champs de la source de données.
