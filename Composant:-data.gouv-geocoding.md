@@ -19,7 +19,7 @@ On entrera :
     **city** dans le champ **Ville**  
     **country** le champ dans **Pays**
 
-Remarque : l'API fonctionne également si le champ **Rue** contient la chaine complète "106 Rue Alexis Labro, 33130 Bègles, France"
+Remarque : l'API fonctionne également si le champ **Rue** contient la chaine complète : "*106 Rue Alexis Labro, 33130 Bègles, France*"
 
 On indiquera les noms souhaités des clés json dans les paramètres Latitude et Longitude, par exemple **lat** et **long**  
 
