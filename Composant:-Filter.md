@@ -91,7 +91,7 @@ et pour filtrer deux conditions on peut utiliser `&&` :
 
 ### Fonctionnement technique
 
-Utilise la syntaxe de la librairie Sift (https://github.com/crcn/sift.js) pour déterminer les conditions.
+Utilise la syntaxe de la librairie loki (https://github.com/techfort/LokiJS/blob/master/tutorials/Query%20Examples.md) pour déterminer les conditions.
 
 **Warning**
 Le composant Filter ne fonctionne que sur des tableaux d'objets.
