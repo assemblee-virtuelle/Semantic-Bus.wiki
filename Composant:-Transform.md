@@ -68,10 +68,11 @@ donnera donc :
   }
 }
 ```
-### Modification de la donnée
+### mode évaluation
 
-On peut également réaliser des traitements sur la donnée, comme lui demander si elle contient bien un signe '@' pour une adresse mail, mettre toutes les valeurs d'un champs en minuscule etc..
+On peut également exécuter du code javascript pour évaluer une propriété.
 On commencera alors le traitement par `=` et on mettra le champs entre `{}`.
+C'est la même logique qu'une formule Excel mais dans un objet plutôt qu'une case
 
 Reprenons cette donnée : 
 ```json
@@ -113,6 +114,18 @@ fields : {
 `contact : = {$name} + " " + {$.fields.Contact} + " " + {$.fields.city}`
 ![Capture d’écran 2024-11-12 021007 (Petit)](https://github.com/user-attachments/assets/2fdccca4-a434-4d31-811b-f5dda1beddd8)
   `
+
+### Librairies disponibles
+en mode évaluation, plusieurs librairies sont disponibles
+
+- [dayjs](https://www.npmjs.com/package/dayjs-with-plugins)
+- [he](https://www.npmjs.com/package/he)
+- [Globalize](https://www.npmjs.com/package/globalize) // avec tous les pays préchargés
+- [path](https://www.npmjs.com/package/path)
+- [cheerio](https://www.npmjs.com/package/cheerio)
+- [removeMarkdown](https://www.npmjs.com/package/remove-markdown)
+- [lodash](https://www.npmjs.com/package/lodash)
+- [sanitizeHtml](https://www.npmjs.com/package/sanitize-html)
 
 ## Mise en garde ⚠️ 
 * les chemins d'accès aux propriétés sont case sensitive
